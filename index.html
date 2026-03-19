@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexus Tech | Premium Electronics</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <a href="/" class="logo">nexus_</a>
+    <nav class="nav-links">
+      <a href="/">Products</a>
+      <a href="/cart.html" class="cart-icon">
+        <i class="ri-shopping-cart-2-line"></i>
+        <span>Cart</span>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="page-title">Featured Products</h1>
+    <div id="loader" class="loader"></div>
+    <div class="products-grid" id="products-grid">
+      <!-- Products will be injected here via JS -->
+    </div>
+  </main>
+
+  <div class="toast" id="toast">Item added to cart!</div>
+
+  <script src="main.js"></script>
+</body>
+</html>
